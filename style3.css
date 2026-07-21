@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+.head1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 10px;
+    height: 70px;
+    width: 100%;
+    text-align: center;
+}
+
+.box2{
+    margin-left: 10px;
+    height: 780px;
+    width: 100%;
+}
+.box-content2{
+    height: 250px;
+    width: 100%;
+    display: flex;
+    align-items:center ;
+    justify-content: space-evenly;
+}
+.box11{
+    margin-left: 10px;
+    height: 550px;
+    width: 100%;
+}
+.box12{
+    margin-left: 10px;
+    height: 250px;
+    width: 100%;
+}
+.main{
+    width: 100%;
+}
+.main h1{
+    color: black;
+    text-align: center;
+}
+.main .p1{
+    color: white;
+    font-size: 16px;
+    margin-left: 40px;
+    font-family: "Tinos", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.row1{
+    height: 150px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.c1{
+    background-color: white;
+    height: 100px;
+    width:29%;
+    display: flex;
+    border-radius: 5px;
+}
+.c1 p{
+    max-width: 180px;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+.row1 img{
+    margin-left: 12px;
+    margin-top: 25px;
+}
+.gift{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}

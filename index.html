@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>amazon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <header>
+
+        <!-- For the navbar -->
+
+        <div class="navbar " id="top">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <div class="logo"></div>
+                </a>
+            </div>
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input placeholder="Search Amazon" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="nav-sign">
+                <p class="n1"><span><a style="text-decoration: none; color: white;" href="form.html">Hello, Sign
+                            in</a></span></p>
+                <p class="n2"><a style="text-decoration: none; color: white;" href="form.html">Accounts & Lists</a></p>
+            </div>
+            <div class="nav-address">
+                <p class="a1">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="a2">India</p>
+                </div>
+            </div>
+            <div class="nav-return">
+                <p class="n2"><span>Returns</span></p>
+                <p class="n2">& Orders </p>
+            </div>
+            <div class="nav-cart cart-badge">
+                <a href="cart.html" target="_blank"
+                    style="text-decoration: none; color: white; display: flex; align-items: center;">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span style="margin-left: 5px;">Cart</span>
+                    <span id="cart-count" style="display: none;"></span>
+                </a>
+            </div>
+        </div>
+        <div class="panel ">
+            <div class="panel-icon ">
+
+                <button class="open-btn" onclick="openPanel()"><i class="fa-solid fa-bars"></i></button>
+
+                <!-- Sidebar div (new panel) -->
+
+                <div class="side-panel" id="sidePanel">
+                    <button class="close-btn" onclick="closePanel()">X</button>
+                    <div class="panel-head">
+                        <i class="fa-solid fa-user"></i>
+                        <h2>Hello,sign in</h2>
+                    </div>
+                    <div class="panel-body">
+                        <h2>Digital Content & Devices</h2>
+                        <br><br>
+                        <h4>Prime Video</h4>
+                        <br>
+                        <h4>Amazon Music</h4>
+                        <br>
+                        <h4>Kindle E-readers & Books</h4>
+                        <br>
+                        <h4>Amazon Appstore</h4>
+                        <br><br>
+                        <hr>
+                        <br><br>
+                        <h2>Shop by Department</h2>
+                        <br><br>
+                        <h4>Electronics</h4>
+                        <br>
+                        <h4>Computers</h4>
+                        <br>
+                        <h4>Smart Home</h4>
+                        <br>
+                        <br>
+                        <hr><br><br>
+                        <h2>Programs & Features</h2>
+                        <br><br>
+                        <h4>Gift Cards</h4>
+                        <br>
+                        <h4>Amazon Live</h4>
+                        <br><br>
+                        <hr>
+                        <br><br>
+                        <h2>Help & Settings</h2>
+                        <br><br>
+                        <h4>Your Account</h4>
+                        <br>
+                        <h4>Amazon Music</h4>
+                        <br>
+                        <h4>Amazon Music</h4>
+                        <br>
+                    </div>
+                </div>
+
+                <!-- Overlay div (to darken background except side panel) -->
+
+                <div class="overlay" id="overlay" onclick="closePanel()"></div>
+
+                <div class="hover-container">
+                    All
+                    <div class="hover-list">
+                        <ul>
+                            <li>Amazon Prime</li>
+                            <li>Amazon Pay</li>
+                            <li>Groceries</li>
+                            <li>Others</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+            <div class="panel-opt ">
+                <button class="btnx" id="btnx1" onclick="showDiv(1)">Home</button>
+                <button class="btnx" id="btnx2" onclick="showDiv(2)">Today's Deals</button>
+                <button class="btnx" id="btnx3" onclick="showDiv(3)">Fresh</button>
+                <button class="btnx" id="btnx4" onclick="showDiv(4)">Customer Service</button>
+                <button class="btnx" id="btnx5" onclick="showDiv(5)">Gift</button>
+                <button class="btnx">Registery</button>
+                <button class="btnx">Sell</button>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- main -->
+
+    <div id="div1" class="content-div">
+
+        <div class="main-carousel">
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="1.jpg" class="d-block w-100" alt="Hero Image 1"
+                            style="height: 600px; object-fit: cover; mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0)); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0));">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Frame_2147205288._CB786510766_.jpg" class="d-block w-100" alt="Hero Image 2"
+                            style="height: 600px; object-fit: cover; mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0)); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0));">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Day_19-1._CB787928816_.jpg" class="d-block w-100" alt="Hero Image 3"
+                            style="height: 600px; object-fit: cover; mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0)); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0));">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Frame_2147205289._CB786510766_.jpg" class="d-block w-100" alt="Hero Image 4"
+                            style="height: 600px; object-fit: cover; mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0)); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0));">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="shop">
+            <div class="box" onclick="window.open('new-year.html', '_blank')" style="cursor: pointer;">
+                <div class="box-content">
+                    <h4>New year, new supplies</h4>
+                    <div class="box-img1" style="background-image: url('10.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+            <div class="box" onclick="window.open('household.html', '_blank')" style="cursor: pointer;">
+                <div class="box-content">
+                    <h4>Household</h4>
+                    <div class="box-img1" style="background-image: url('box2_image.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+            <div class="box" onclick="window.open('furniture.html', '_blank')" style="cursor: pointer;">
+                <div class="box-content">
+                    <h4>Furniture</h4>
+                    <div class="box-img1" style="background-image: url('box3_image.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+
+
+            <div class="box" onclick="window.open('electronics.html', '_blank')" style="cursor: pointer;">
+                <div class="box-content">
+                    <h4>Electronics</h4>
+                    <div class="box-img1" style="background-image: url('box4_image.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+
+
+            <div class="box">
+                <div class="box-content">
+                    <h4>Home Decore</h4>
+                    <div class="box-img1" style="background-image: url('20.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-content">
+                    <h4>Pet Care</h4>
+                    <div class="box-img1" style="background-image: url('box6_image.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-content">
+                    <h4>New Arrivals in Toys</h4>
+                    <div class="box-img1" style="background-image: url('box7_image.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-content">
+                    <h4>Fashion Trends</h4>
+                    <div class="box-img1" style="background-image: url('box8_image.jpg');">
+                    </div>
+                    <p>see more</p>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+
+    <!--todays deal  -->
+
+    <div id="div2" class="content-div">
+
+        <div class="other-main">
+            <div class="shop1">
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>House Holds</h3>
+                        <div class="box-img1" style="background-image: url(X.jpg);">
+                        </div>
+                        <div>
+                            <p style="margin: 0px;">Couple Family Statue | Ceramic Thinker Sculpture | Home Decor Items
+                                for Living Room Show Piece | Table Artifact </p>
+                            <p style="margin: 2px;">★★★★☆</p>
+                            <p style="font-size: 30px; margin: 0px;">₹799 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>1499</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>Mobile-Covers</h3>
+                        <div class="box-img1" style="background-image: url('K.jpg');">
+                        </div>
+                        <div>
+                            <p style="margin: 4px;">TheGiftKart Shockproof Crystal Clear Back Cover Case for OnePlus
+                                Nord 4 5G </p>
+                            <p style="margin: 0px;">★★★★☆</p>
+                            <p style="font-size: 30px; margin: 0px;">₹199 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>399</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>Clocks</h3>
+                        <div class="box-img1" style="background-image: url('M.jpg');">
+                        </div>
+                        <div>
+                            <p style="margin: 0px;">Solimo 12-Inch Marble Dial Fascinate Plastic Analog Wall Clock
+                                (Silent Movement, Metal Color Frame) </p>
+                            <p style="margin: 0px;">★★★★★</p>
+                            <p style="font-size: 30px; margin: 0px;">₹529 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>1099</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>Curtains</h3>
+                        <div class="box-img1" style="background-image: url('Y.jpg');">
+                        </div>
+                        <div>
+                            <p style="margin: 0px;">Homestan Blackout Door Curtains 7 Feet Long Set of 2, Room Darkening
+                                Blackout Parda 7 Feet with Grommet Design for Home Decor (7x4 Feet,Indigo Blue) </p>
+                            <p style="margin: 0px;">★★★★☆</p>
+                            <p style="font-size: 30px; margin: 0px;">₹999 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>1499</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>UNO</h3>
+                        <div class="box-img1" style="background-image: url('O.jpg');">
+                        </div>
+                        <div>
+                            <p style="margin: 0px;">Mattel Games ​UNO Show ‘em No Mercy Card Game for Kids,Family
+                                Parties and Travel with Extra Cards, Special Rules and Tougher Penalties.</p>
+                            <p style="margin: 0px;">★★★★★</p>
+                            <p style="font-size: 30px; margin: 0px;">₹259 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>299</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>Bag</h3>
+                        <div class="box-img1" style="background-image: url('Z.jpg');">
+                        </div>
+                        <div>
+                            <p style="margin: 0px;">American Tourister Fizz Black Backpack School bag for travel with
+                                Organizer Bottle compartment water resistant backpack for Men </p>
+                            <p style="margin: 0px;">★★★★☆</p>
+                            <p style="font-size: 30px; margin: 0px;">₹899 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>1899</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>Wep Cam</h3>
+                        <div class="box-img1" style="background-image: url('W1.jpg');">
+                        </div>
+                        <div>
+                            <p style="margin: 0px;">Zebronics Zeb-Crystal Clear Web Camera with 3P Lens,Built-in
+                                Microphone,Auto White Balance,Night Vision and Manual Switch for LED (Black) </p>
+                            <p style="margin: 0px;">★★★★★</p>
+                            <p style="font-size: 30px; margin: 0px;">₹699 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>1299</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="box1">
+                    <div class="box-content1">
+                        <h3>Napkins</h3>
+                        <div class="box-img1" style="background-image: url('B1.jpg');">
+                        </div>
+                        <div>
+                            <p style="margin: 4px;">UrbanLeaf Super Soft Microfiber Hand Towels, Gym & Workout Towels (4
+                                Pieces, Multi Colors), 400 GSM </p>
+                            <p style="margin: 0px;">★★★★☆</p>
+                            <p style="font-size: 30px; margin: 0px;">₹399 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>699</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class=" box1">
+                    <div class="box-content1">
+                        <h3>Books</h3>
+                        <div class="box-img1" style="background-image: url('S.png');">
+                        </div>
+                        <div>
+                            <p style="margin: 4px;">Dopamine Detox : A Short Guide to Remove Distractions and Get Your
+                                Brain to Do Hard Things </p>
+                            <p style="margin: 0px;">★★★★★</p>
+                            <p style="font-size: 30px; margin: 0px;">₹199 <sub
+                                    style="font-size: 10px;">M.R.P=₹<del>299</del></sub></p>
+                            <button class="btn1">Add To Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Fresh -->
+
+    <div id="div3" class="content-div">
+        <div class="head1">
+            <h2>Groceries & Food</h2>
+        </div>
+        <div class="box2">
+            <div class="box-content2">
+                <img src="Fruits__vegetables_copy_2.jpg" height="200px" width="150px">
+                <img src="Atta_Rice__grains.jpg" height="200px" width="150px">
+                <img src="Dals__Pulses.jpg" height="200px" width="150px">
+                <img src="Oil__Ghee.jpg" height="200px" width="150px">
+                <img src="Masala_sugar__spices.jpg" height="200px" width="150px">
+            </div>
+            <div class="box-content2">
+                <img src="Milk__dairy.jpg" height="200px" width="150px">
+                <img src="Snacks__biscuits-2.jpg" height="200px" width="150px">
+                <img src="Cereals__dry_fruits.jpg" height="200px" width="150px">
+                <img src="Tea_coffee__drink_mixes.jpg" height="200px" width="150px">
+                <img src="Juices__cold_drinks.jpg" height="200px" width="150px">
+            </div>
+            <div class="box-content2">
+                <img src="Chocolates__ice_creams.jpg" height="200px" width="150px">
+                <img src="Breads__bakery.jpg" height="200px" width="150px">
+                <img src="Sauces__spreads.jpg" height="200px" width="150px">
+                <img src="Ready_to_eat__frozen_food.jpg" height="200px" width="150px">
+                <img src="Noodles__pasta.jpg" height="200px" width="150px">
+            </div>
+        </div>
+        <div class="head1">
+            <h2>Beauty & Personal Care</h2>
+        </div>
+        <div class="box11">
+            <div class="box-content2">
+                <img src="Bath__body-2.jpg" height="200px" width="150px">
+                <img src="Hair_care.jpg" height="200px" width="150px">
+                <img src="Skin__face.jpg" height="200px" width="150px">
+                <img src="Deos__perfumes.jpg" height="200px" width="150px">
+                <img src="Mens_grooming.jpg" height="200px" width="150px">
+            </div>
+            <div class="box-content2">
+                <img src="Oral_care.jpg" height="200px" width="150px">
+                <img src="Baby_care-2.jpg" height="200px" width="150px">
+                <img src="Makeup__cosmetics.jpg" height="200px" width="150px">
+                <img src="Pharma__wellness.jpg" height="200px" width="150px">
+                <img src="Diet__nutrition.jpg" height="200px" width="150px">
+            </div>
+        </div>
+        <div class="head1">
+            <h2>HouseHold essentials</h2>
+        </div>
+        <div class="box12">
+            <div class="box-content2">
+                <img src="Laundry_detergents.jpg" height="200px" width="150px">
+                <img src="Household__toilet_cleaners.jpg
+                " height="200px" width="150px">
+                <img src="Cleaning_supplies.jpg" height="200px" width="150px">
+                <img src="Home__kitchen.jpg" height="200px" width="150px">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- customer service -->
+
+
+    <div id="div4" class="content-div">
+
+        <div class="main1">
+            <br>
+            <h1>Welcome to Amazon Customer Service</h1>
+            <br>
+            <p class="p1">What would you like help with today? You can quickly take care of most things here, or connect
+                with us when needed.</p>
+            <div class="row1">
+                <div class="c1">
+                    <img src="c1.png" height="50px" width="50px">
+                    <p>A delivery, order or return</p>
+                </div>
+                <div class="c1">
+                    <img src="c2.png" height="50px" width="50px">
+                    <p>eBooks, Prime Videos, Music, or Games</p>
+                </div>
+                <div class="c1">
+                    <img src="c3.png" height="50px" width="50px">
+                    <p>Amazon Prime</p>
+                </div>
+            </div>
+            <div class="row1">
+                <div class="c1">
+                    <img src="c4.png" height="50px" width="50px">
+                    <p>Payment, charges or gift cards</p>
+                </div>
+                <div class="c1">
+                    <img src="c5.png" height="50px" width="50px">
+                    <p>Address, security & privacy</p>
+                </div>
+                <div class="c1">
+                    <img src="c6.png" height="50px" width="50px">
+                    <p>Memberships, subscriptions or communications</p>
+                </div>
+            </div>
+            <div class="row1">
+                <div class="c1">
+                    <img src="c7.png" height="50px" width="50px">
+                    <p>Kindle, Fire, Alexa, or other Amazon devices</p>
+                </div>
+                <div class="c1">
+                    <img src="c11.png" height="50px" width="50px">
+                    <p>Report Something Suspicious</p>
+                </div>
+                <div class="c1">
+                    <img src="c8.png" height="50px" width="50px">
+                    <p>Accessibility</p>
+                </div>
+            </div>
+            <div class="row1">
+                <div class="c1">
+                    <img src="c9.png" height="50px" width="50px">
+                    <p>Something else</p>
+                </div>
+                <div class="c1">
+                    <img src="c10.png" height="50px" width="50px">
+                    <p>Login & password</p>
+                </div>
+                <div class="c1">
+                    <img src="c2.png" height="50px" width="50px">
+                    <p>eBooks, Prime Videos, Music, or Games</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift -->
+
+    <div id="div5" class="content-div">
+        <div>
+            <img src="D1.jpg" height="400px" width="49%">
+            <img src="D2.jpg" height="400px" width="49%">
+        </div>
+        <div>
+            <img src="D3.jpg" height="200px" width="49%">
+            <img src="D4.jpg" height="200px" width="49%">
+        </div>
+        <div class="gift">
+            <div>
+                <img src="D5.jpg" height="150px" width="250px">
+            </div>
+            <div>
+                <img src="D6.jpg" height="150px" width="250px">
+            </div>
+            <div>
+                <img src="D7.jpg" height="150px" width="250px">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="faq-container">
+        <h2>Frequently Asked Questions</h2>
+        <div id="faq-content">
+            <!-- Questions will be injected here via JS -->
+        </div>
+        <div id="faq-pagination" class="pagination">
+            <!-- Pagination buttons will be injected here via JS -->
+        </div>
+    </div>
+
+    <footer>
+
+        <!-- Foot panel -->
+
+        <div class="foot-panel1">
+            <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Back To Top</a>
+        </div>
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Amazon</a>
+                <a>Investor Relations</a>
+                <a>Amazon Devices</a>
+                <a>Amazon Science</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a>Sell products on Amazon</a>
+                <a>Sell on Amazon Business</a>
+                <a>Sell apps on Amazon</a>
+                <a>Become an Affiliate</a>
+                <a>Advertise Your Products</a>
+                <a>Self-Publish with Us</a>
+                <a>Host an Amazon Hub</a>
+            </ul>
+            <ul>
+                <p>Amazon Payment Products</p>
+                <a>Amazon Business Card</a>
+                <a>Shop with Points</a>
+                <a>Reload Your Balance</a>
+                <a>Amazon Currency Converter</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a>Amazon and COVID-19</a>
+                <a>Your Account</a>
+                <a>Your Orders</a>
+                <a>Shipping Rates & Policies</a>
+                <a>Returns & Replacements</a>
+                <a>Manage Your Content and Devices</a>
+                <a>Help</a>
+            </ul>
+        </div>
+        <div class="foot-panel3">
+            <a href="index.html">
+                <div class="logo"> </div>
+            </a>
+        </div>
+        <div class="foot-panel4">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                © 1996-2025 Amazon.com, Inc. or its affiliates
+            </div>
+        </div>
+    </footer>
+    <script src="cart.js"></script>
+    <script src="script2.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,685 @@
+* {
+    margin: 0;
+    font-family: Arial;
+
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    height: 60px;
+    width: 100%;
+    /* top: 0; removed as header controls this */
+    min-width: 1000px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* position: sticky; removed as header controls this */
+    /* z-index: 200; removed */
+}
+
+.nav-logo {
+    /* margin-top: 0px;
+    margin-bottom: 25px; */
+    height: 50px;
+    width: 80px;
+}
+
+.logo {
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+}
+
+.border {
+    border: none;
+}
+
+.border:hover {
+    border: none;
+}
+
+.a1 {
+    font-size: 0.7rem;
+    margin-left: 15px;
+}
+
+.a2 {
+    font-size: 0.9rem;
+    margin-left: 3px;
+}
+
+.add-icon {
+    display: flex;
+}
+
+.nav-search {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: white;
+    height: 30px;
+    width: 550px;
+    border-radius: 3px;
+}
+
+.nav-search:hover {
+    border: 2px solid orange;
+}
+
+.search-select {
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    height: 30px;
+    width: 40px;
+    background-color: rgb(246, 251, 253);
+    text-align: center;
+    font-size: 10px;
+    border: none;
+}
+
+.search-input {
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon {
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    background-color: #febd68;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    color: black;
+}
+
+.n1 {
+    font-size: 0.5rem;
+}
+
+.n2 {
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.nav-cart i {
+    font-size: 24px;
+}
+
+.nav-cart {
+    display: flex;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.panel {
+    display: flex;
+    height: 40px;
+    width: 100%;
+    min-width: 1000px;
+    font-size: 14px;
+    background-color: #222f3d;
+    color: white;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 20px;
+    gap: 20px;
+    /* position: sticky; removed */
+    /* top: 60px; removed */
+    z-index: 199;
+}
+
+.panel-opt p {
+    display: inline;
+    margin-left: 10px;
+
+}
+
+.panel-opt {
+    width: 70%;
+
+}
+
+.panel-opt a {
+
+    text-decoration: none;
+    color: white;
+
+
+}
+
+.panel-deals {
+    justify-content: end;
+    font-weight: 600;
+}
+
+.hover-container {
+    position: relative;
+    display: inline-block;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+.hover-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+    min-width: 150px;
+    color: #007185;
+}
+
+
+.hover-container:hover .hover-list {
+    display: block;
+}
+
+
+.hover-list ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.hover-list ul li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.hover-list ul li:last-child {
+    border-bottom: none;
+}
+
+.hover-list ul li:hover {
+    background-color: #f0f0f0;
+}
+
+
+.open-btn {
+    background-color: #222f3d;
+    margin-top: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1500;
+}
+
+
+.side-panel {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 20%;
+    height: 100vh;
+    background: white;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    transition: left 0.3s ease;
+    z-index: 2000;
+}
+
+
+.close-btn {
+    background-color: #222f3d;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    position: absolute;
+    border-radius: 10px;
+    top: 7px;
+    right: 10px;
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.side-panel.active {
+    left: 0;
+}
+
+.panel-head {
+    background-color: #222f3d;
+    color: white;
+    width: 100%;
+    height: 45px;
+    font-size: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+.panel-head i {
+    margin-top: 15px;
+    margin-left: 15px;
+}
+
+.panel-head h2 {
+    margin-top: 12px;
+    margin-left: 12px;
+}
+
+.panel-body {
+    color: black;
+    padding: 20px;
+    gap: 40px;
+    margin-top: 5px;
+}
+
+.panel-body h4 {
+    border-bottom: 20px;
+}
+
+.main-carousel {
+    z-index: 1;
+}
+
+.shop {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(253, 253, 246);
+}
+
+.box {
+    height: 350px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 5px;
+    margin: 10px;
+
+}
+
+.box-img1 {
+    height: 230px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+
+}
+
+.box-content p {
+    color: #007185;
+    font-size: 0.7rem;
+}
+
+footer {
+    margin-top: 50px;
+}
+
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+.foot-panel1 a {
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+.foot-panel2 {
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul {
+    margin-top: 20px;
+}
+
+ul a {
+    display: block;
+    font-size: 0.7rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+ul a:hover {
+    text-decoration: underline;
+}
+
+.foot-panel3 {
+    background-color: #222f3d;
+    color: #dddddd;
+    border-top: 0.5px solid white;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+
+.foot-panel4 {
+    background-color: #0f1111;
+    color: #dddddd;
+    height: 80px;
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.foot-panel4 a {
+    padding: 5 px;
+}
+
+.pages {
+    padding-top: 25px;
+}
+
+.copyright {
+    padding-top: 5px;
+}
+
+
+
+
+
+
+@import url("https://fonts.googleapis.com/css2?family=Bangers&family=Lexend+Giga:wght@100..900&family=Merienda:wght@300..900&family=Mogra&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+.shop1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(253, 253, 246);
+}
+
+.box1 {
+    height: 450px;
+    width: 25%;
+    background-color: white;
+    padding: 20px 0px 5px;
+    margin: 10px;
+
+}
+
+.box-img1 {
+    height: 270px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-content1 {
+    margin-left: 1rem;
+    margin-right: 1rem;
+
+}
+
+.box-content1 p {
+    color: #007185;
+    font-size: 0.7rem;
+}
+
+.box-content1 h3 {
+    font-family: "Raleway", serif;
+
+}
+
+.btn1 {
+    border-radius: 10px;
+    background-color: rgb(254, 213, 50);
+    color: #383d52;
+    border: none;
+}
+
+.btn1:hover {
+    background-color: orange;
+}
+
+
+
+
+
+
+
+@import url("https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+.head1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 10px;
+    height: 70px;
+    width: 100%;
+    text-align: center;
+    font-size: 26px;
+    margin-top: 90px;
+}
+
+.box2 {
+    margin-left: 10px;
+    height: 780px;
+    width: 100%;
+}
+
+.box-content2 {
+    height: 250px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.box11 {
+    margin-left: 10px;
+    height: 550px;
+    width: 100%;
+}
+
+.box12 {
+    margin-left: 10px;
+    height: 250px;
+    width: 100%;
+}
+
+.main1 {
+    width: 100%;
+    background: linear-gradient(#017185, white);
+}
+
+.main1 h1 {
+    color: black;
+    text-align: center;
+
+}
+
+.main1 .p1 {
+    color: white;
+    font-size: 16px;
+    margin-left: 40px;
+    font-family: "Tinos", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.row1 {
+    height: 150px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.c1 {
+    background-color: white;
+    height: 100px;
+    width: 29%;
+    display: flex;
+    border-radius: 5px;
+}
+
+.c1 p {
+    max-width: 180px;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.row1 img {
+    margin-left: 12px;
+    margin-top: 25px;
+}
+
+.gift {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+
+.content-div {
+    display: none;
+}
+
+/* Style for the buttons */
+.btnx {
+    margin: 10px;
+    background-color: #222f3d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btnx:hover {
+    background-color: #3c495a;
+    border-radius: 5px;
+}
+
+.btnx.active {
+    background-color: #febd68;
+    color: black;
+    border-radius: 5px;
+}
+
+#div2,
+#div3,
+#div4,
+#div5 {
+
+    margin-top: 80px;
+}
+
+/* FAQ Section */
+.faq-container {
+    padding: 40px;
+    background-color: #fff;
+    margin-top: 20px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.faq-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.faq-question {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #444;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-question i {
+    transition: transform 0.3s ease;
+}
+
+.faq-answer {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+.page-btn {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.page-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.page-btn.active {
+    background-color: #e6e6e6;
+    font-weight: bold;
+    border-color: #ccc;
+}
+
+.page-btn:disabled {
+    color: #ccc;
+    cursor: not-allowed;
+    background-color: #fff;
+}

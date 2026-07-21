@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Bangers&family=Lexend+Giga:wght@100..900&family=Merienda:wght@300..900&family=Mogra&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+.shop1{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-evenly;
+    background-color: rgb(253, 253, 246);
+}
+.box1{
+    height: 480px;
+    width: 25%;
+    background-color: white;
+    padding: 20px 0px 5px;
+    margin: 10px;
+    
+}
+.box-img1{
+    height:230px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.box-content1{
+    margin-left:1rem ;
+    margin-right: 1rem;
+
+}
+.box-content1 p{
+    color: #007185;
+    font-size: 0.7rem;
+}
+.heading{
+    background-color: rgb(253, 253, 246);
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.special{
+    font-size:5rem;
+    font-family: "Lexend ", serif;
+    /* color: transparent; */
+    color: rgb(253, 253, 246);
+    -webkit-text-stroke: 2px #383d52;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+.special::before{
+    content: "SPECIALS";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    overflow: hidden;
+    color: #383d52;
+    -webkit-text-stroke: 0px #383d52;
+    border-right: 4px solid #383d52;
+    animation: animate 6s ease-in-out infinite;
+}
+@keyframes animate
+{
+    0%,100%{
+        width: 0%;
+    }
+    50%{
+        width: 100%;
+    }
+}
+.box-content1 h4{
+    font-family: "Raleway", serif;
+
+}
+.btn1{
+    border-radius: 10px;
+    background-color: rgb(254, 213, 50);
+    color: #383d52;
+    border: none;
+}
+.btn1:hover{
+    background-color: orange;
+}

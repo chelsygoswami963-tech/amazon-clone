@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Household - Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="navbar" id="top">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <div class="logo"></div>
+                </a>
+            </div>
+            <div class="nav-address">
+                <p class="a1">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="a2">India</p>
+                </div>
+            </div>
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input placeholder="Search Amazon" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="nav-sign">
+                <p class="n1"><span><a style="text-decoration: none; color: white;" href="form.html">Hello, Sign
+                            in</a></span></p>
+                <p class="n2"><a style="text-decoration: none; color: white;" href="form.html">Accounts & Lists</a></p>
+            </div>
+            <div class="nav-return">
+                <p class="n2"><span>Returns</span></p>
+                <p class="n2">& Orders </p>
+            </div>
+            <div class="nav-cart cart-badge">
+                <a href="cart.html" target="_blank"
+                    style="text-decoration: none; color: white; display: flex; align-items: center;">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span style="margin-left: 5px;">Cart</span>
+                    <span id="cart-count" style="display: none;"></span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="category-header">
+        <h1>Household Essentials</h1>
+        <p>Check each product page for other buying options.</p>
+    </div>
+
+    <div class="results-count">
+        <span>1-5 of 5 results for <strong>"Household"</strong></span>
+    </div>
+
+    <div class="product-list">
+        <div class="product-card">
+            <div class="product-image-section">
+                <div class="product-placeholder"
+                    style="background: url('LizolDisinfectantSurfaceCleaner.jpeg') center/cover no-repeat;">
+                    <span>All-Purpose<br>Cleaner</span>
+                </div>
+            </div>
+            <div class="product-details">
+                <div>
+                    <h3>Lizol Disinfectant Surface Cleaner - 2L (Citrus Scent) | Kills 99.9% Germs, Pleasant Fragrance
+                    </h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="review-count">(12,345)</span>
+                    </div>
+                    <div class="price-section">
+                        <span class="price-symbol">₹</span><span class="price">349</span>
+                        <span class="original-price">M.R.P: <del>₹450</del></span>
+                        <span class="discount-badge">22% off</span>
+                    </div>
+                    <div class="delivery-info">FREE delivery Thu, 19 Feb</div>
+                </div>
+                <div>
+                    <button class="add-to-cart-btn"
+                        onclick="addToCart({id: 'household-1', name: 'Lizol Disinfectant Surface Cleaner - 2L (Citrus Scent)', price: 349, image: 'LizolDisinfectantSurfaceCleaner.jpeg'})">Add
+                        to cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-section">
+                <div class="product-placeholder"
+                    style="background: url('TupperwareStorageContainersSet.jpg') center/cover no-repeat;">
+                    <span>Storage<br>Containers</span>
+                </div>
+            </div>
+            <div class="product-details">
+                <div>
+                    <div class="sponsored-badge">Sponsored</div>
+                    <h3>Tupperware Storage Containers Set - 6 Pieces (Airtight) | BPA Free, Microwave Safe, Dishwasher
+                        Safe</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="review-count">(8,765)</span>
+                    </div>
+                    <div class="price-section">
+                        <span class="price-symbol">₹</span><span class="price">1,299</span>
+                        <span class="original-price">M.R.P: <del>₹2,100</del></span>
+                        <span class="discount-badge">38% off</span>
+                    </div>
+                    <div class="delivery-info">FREE delivery Thu, 19 Feb</div>
+                    <div class="product-features">1K+ bought in past month</div>
+                </div>
+                <div>
+                    <button class="add-to-cart-btn"
+                        onclick="addToCart({id: 'household-2', name: 'Tupperware Storage Containers Set - 6 Pieces (Airtight)', price: 1299, image: 'TupperwareStorageContainersSet.jpg'})">Add
+                        to cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-section">
+                <div class="product-placeholder"
+                    style="background: url('PrestigeSwingDustbin42LitreswithLid.webp') center/cover no-repeat;">
+                    <span>Trash<br>Bin</span>
+                </div>
+            </div>
+            <div class="product-details">
+                <div>
+                    <h3>Prestige Swing Dustbin 42 Litres with Lid - Grey | Sturdy Build, Easy to Clean</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="review-count">(5,432)</span>
+                    </div>
+                    <div class="price-section">
+                        <span class="price-symbol">₹</span><span class="price">899</span>
+                        <span class="original-price">M.R.P: <del>₹1,299</del></span>
+                        <span class="discount-badge">31% off</span>
+                    </div>
+                    <div class="delivery-info">FREE delivery Thu, 19 Feb</div>
+                </div>
+                <div>
+                    <button class="add-to-cart-btn"
+                        onclick="addToCart({id: 'household-3', name: 'Prestige Swing Dustbin 42 Litres with Lid - Grey', price: 899, image: 'PrestigeSwingDustbin42LitreswithLid.webp'})">Add
+                        to cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-section">
+                <div class="product-placeholder"
+                    style="background: url('ScottMegaRollPaperTowels.jpeg') center/cover no-repeat;">
+                    <span>Paper<br>Towels</span>
+                </div>
+            </div>
+            <div class="product-details">
+                <div>
+                    <h3>Scott Mega Roll Paper Towels - Pack of 12 Rolls | Super Absorbent, 2-Ply Strong</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <span class="review-count">(4,567)</span>
+                    </div>
+                    <div class="price-section">
+                        <span class="price-symbol">₹</span><span class="price">599</span>
+                        <span class="original-price">M.R.P: <del>₹899</del></span>
+                        <span class="discount-badge">33% off</span>
+                    </div>
+                    <div class="delivery-info">FREE delivery Thu, 19 Feb</div>
+                    <div class="delivery-date">Or fastest delivery <strong>Tomorrow, 18 Feb</strong></div>
+                </div>
+                <div>
+                    <button class="add-to-cart-btn"
+                        onclick="addToCart({id: 'household-4', name: 'Scott Mega Roll Paper Towels - Pack of 12 Rolls', price: 599, image: 'ScottMegaRollPaperTowels.jpeg'})">Add
+                        to cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-image-section">
+                <div class="product-placeholder" style="background: url('VimDishwashGel.jpg') center/cover no-repeat;">
+                    <span>Dish<br>Soap</span>
+                </div>
+            </div>
+            <div class="product-details">
+                <div>
+                    <div class="sponsored-badge">Sponsored</div>
+                    <h3>Vim Dishwash Gel - 2 Litres (Lemon Fresh) | Tough on Grease, Gentle on Hands</h3>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="review-count">(15,678)</span>
+                    </div>
+                    <div class="price-section">
+                        <span class="price-symbol">₹</span><span class="price">289</span>
+                        <span class="original-price">M.R.P: <del>₹399</del></span>
+                        <span class="discount-badge">28% off</span>
+                    </div>
+                    <div class="delivery-info">FREE delivery Thu, 19 Feb</div>
+                </div>
+                <div>
+                    <button class="add-to-cart-btn"
+                        onclick="addToCart({id: 'household-5', name: 'Vim Dishwash Gel - 2 Litres (Lemon Fresh)', price: 289, image: 'VimDishwashGel.jpg'})">Add
+                        to cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="cart.js"></script>
+    <script src="script2.js"></script>
+</body>
+
+</html>
